@@ -13,8 +13,6 @@ AI 기반 장면 단위 영상 분석 및 제작 팀 협업 서비스
 ![Status](https://img.shields.io/badge/Status-In%20Development-5B82FF?style=flat-square&labelColor=42506B)
 ![Team](https://img.shields.io/badge/Team-Merge%20Simpson-3D6BFF?style=flat-square&labelColor=42506B)
 
-<br>
-
 ## About Us
 
 **Merge-Simpson**은 대구소프트웨어마이스터고등학교의 
