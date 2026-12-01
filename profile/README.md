@@ -2,8 +2,6 @@
   <img src="./assets/SspectBanner.png" alt="SceneSpect banner" width="100%" />
 </p>
 
-<div align="center">
-
 # Scene-Spect
 
 ### 한 장면이 영상을 바꾼다.
@@ -14,8 +12,6 @@ AI 기반 장면 단위 영상 분석 및 제작 팀 협업 서비스
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-5B82FF?style=flat-square&labelColor=42506B)
 ![Team](https://img.shields.io/badge/Team-Merge%20Simpson-3D6BFF?style=flat-square&labelColor=42506B)
-
-</div>
 
 <br>
 
